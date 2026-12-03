@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tudo sobre o futebol brasileiro: clubes, campeonatos e notícias.">
+    <title>Futebol Brasil | O Melhor do Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">⚽ FUTEBOL<span>BRASIL</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#campeonatos">Campeonatos</a></li>
+            <li><a href="#clubes">Clubes</a></li>
+            <li><a href="#historia">História</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="tag">A PAIXÃO NACIONAL</span>
+            <h1>O FUTEBOL<br>ESTÁ NO NOSSO<br><span>SANGUE!</span></h1>
+            <p>
+                Conheça a história, os grandes clubes e os principais
+                campeonatos do futebol brasileiro.
+            </p>
+            <a href="#campeonatos" class="btn">EXPLORAR FUTEBOL</a>
+        </div>
+    </section>
+
+    <section class="section" id="campeonatos">
+        <div class="section-title">
+            <span>COMPETIÇÕES</span>
+            <h2>Principais campeonatos</h2>
+            <p>As competições que movimentam o futebol brasileiro.</p>
+        </div>
+
+        <div class="cards">
+            <article class="card">
+                <div class="card-icon">🏆</div>
+                <h3>Brasileirão</h3>
+                <p>
+                    Principal campeonato nacional, reunindo clubes
+                    de diferentes regiões do Brasil.
+                </p>
+                <span class="category">PONTOS CORRIDOS</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🥇</div>
+                <h3>Copa do Brasil</h3>
+                <p>
+                    Competição nacional disputada em fases eliminatórias,
+                    com clubes de todo o país.
+                </p>
+                <span class="category">MATA-MATA</span>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🌎</div>
+                <h3>Libertadores</h3>
+                <p>
+                    Torneio continental que reúne grandes clubes
+                    da América do Sul.
+                </p>
+                <span class="category">CONTINENTAL</span>
+            </article>
+        </div>
+    </section>
+
+    <section class="section clubs-section" id="clubes">
+        <div class="section-title">
+            <span>TRADIÇÃO E PAIXÃO</span>
+            <h2>Grandes clubes brasileiros</h2>
+            <p>Alguns dos clubes mais conhecidos do futebol nacional.</p>
+        </div>
+
+        <div class="clubs-grid" id="clubsGrid">
+            <div class="club">🔴⚫<h3>Flamengo</h3><p>Rio de Janeiro</p></div>
+            <div class="club">⚪⚫<h3>Corinthians</h3><p>São Paulo</p></div>
+            <div class="club">🔵⚪<h3>Grêmio</h3><p>Porto Alegre</p></div>
+            <div class="club">⚪🟢<h3>Palmeiras</h3><p>São Paulo</p></div>
+            <div class="club">🔴⚪<h3>São Paulo</h3><p>São Paulo</p></div>
+            <div class="club">⚫⚪<h3>Santos</h3><p>Santos</p></div>
+            <div class="club">⚫⚪<h3>Botafogo</h3><p>Rio de Janeiro</p></div>
+            <div class="club">🔴⚫<h3>Atlético-MG</h3><p>Belo Horizonte</p></div>
+        </div>
+    </section>
+
+    <section class="history" id="historia">
+        <div class="history-content">
+            <span class="tag">NOSSA HISTÓRIA</span>
+            <h2>O Brasil é o país do futebol!</h2>
+            <p>
+                O futebol chegou ao Brasil no final do século XIX
+                e rapidamente conquistou o coração dos brasileiros.
+                Com o passar dos anos, o país revelou grandes jogadores,
+                clubes históricos e momentos inesquecíveis.
+            </p>
+            <p>
+                A Seleção Brasileira é uma das maiores referências
+                do esporte mundial, reconhecida por sua tradição,
+                talento e conquistas em Copas do Mundo.
+            </p>
+        </div>
+        <div class="history-ball">⚽</div>
+    </section>
+
+    <section class="section" id="noticias">
+        <div class="section-title">
+            <span>FIQUE INFORMADO</span>
+            <h2>Notícias do futebol</h2>
+            <p>Conheça os principais assuntos do esporte.</p>
+        </div>
+
+        <div class="cards">
+            <article class="card news-card">
+                <div class="news-icon">🇧🇷</div>
+                <h3>Seleção Brasileira</h3>
+                <p>Acompanhe a história, os jogadores e as competições da Seleção.</p>
+            </article>
+
+            <article class="card news-card">
+                <div class="news-icon">🏟️</div>
+                <h3>Futebol nacional</h3>
+                <p>Conheça os campeonatos estaduais e as principais disputas nacionais.</p>
+            </article>
+
+            <article class="card news-card">
+                <div class="news-icon">⭐</div>
+                <h3>Craques do Brasil</h3>
+                <p>Relembre grandes nomes que marcaram gerações no futebol.</p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <a href="#" class="logo">⚽ FUTEBOL<span>BRASIL</span></a>
+    <p>Feito para quem ama futebol brasileiro.</p>
+    <p>© <span id="year"></span> Futebol Brasil. Todos os direitos reservados.</p>
+</footer>
+
+<button id="topBtn" title="Voltar ao topo">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
